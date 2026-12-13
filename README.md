@@ -124,3 +124,4 @@ Yes. The Settings panel switches between absolute LUFS and relative LU display, 
 Nugen Audio VisLM is a trademark of Nugen Audio. Windows is a trademark of Microsoft Corporation. Screen layouts, standards support, and preset behavior may change between plugin releases, so check the vendor documentation for your installed version.
 
 <!-- m:b3d86ddd44 -->
+
